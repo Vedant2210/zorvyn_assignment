@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create an Axios instance
 const API = axios.create({
-  baseURL: 'http://127.0.0.1:5000/api', // Point to correct local backend
+  baseURL: import.meta.env.VITE_API_URL || 'http://127.0.0.1:5000/api', // Maps securely to Cloud or Localhost
 });
 
 // Add a request interceptor to inject the token
