@@ -17,7 +17,14 @@ This project is developed as part of an assignment to showcase full-stack develo
 ---
 
 ### You can explore the deployed application here:
-🌐 Live Demo: https://zorvyn-assignment-woad.vercel.app/
+You can explore the application using the links below:
+
+🌐 Frontend (Live App):
+https://zorvyn-assignment-woad.vercel.app/
+
+⚙️ Backend (API Server):
+https://zorvyn-assignment-hr7c.onrender.com/
+
 
 Use the following credentials to log in:
 
